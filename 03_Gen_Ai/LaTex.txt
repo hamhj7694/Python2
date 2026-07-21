@@ -1,0 +1,10 @@
+데이터분석이나 머신러닝은 수학적 표현식이 많음. 
+대부분의 수학식에는 편의를 위해 라틴어 문자를 사용하고 있음. 
+이를 위한 전용문법 LaTeX(레이텍,라텍) 문법
+
+LaTeX 문법소개 페이지
+https://brave-kettle-402.notion.site/LaTeX-2f68fa75150680ab8aa9c30e06b46655?pvs=73
+
+
+LaTex 을 만들어주는 사이트
+https://editor.codecogs.com

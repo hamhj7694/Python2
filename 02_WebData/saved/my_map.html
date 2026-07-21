@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cfcedf90bc57029549ae9ba7f8a620a7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_cfcedf90bc57029549ae9ba7f8a620a7" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cfcedf90bc57029549ae9ba7f8a620a7 = L.map(
+                "map_cfcedf90bc57029549ae9ba7f8a620a7",
+                {
+                    center: [37.55, 126.99],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_938a40209d29abb47f674bb4b467500b = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_938a40209d29abb47f674bb4b467500b.addTo(map_cfcedf90bc57029549ae9ba7f8a620a7);
+        
+    
+            var tile_layer_2aa99e8a88ec730c38026b73967c81fc = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detect_retina": false, "max_native_zoom": 19, "max_zoom": 19, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+            var mini_map_0826c7b5c5693beb8f9c88b546b48f59 = new L.Control.MiniMap(
+                tile_layer_2aa99e8a88ec730c38026b73967c81fc,
+                {
+  "position": "bottomright",
+  "width": 150,
+  "height": 150,
+  "collapsedWidth": 25,
+  "collapsedHeight": 25,
+  "zoomLevelOffset": -5,
+  "centerFixed": false,
+  "zoomAnimation": false,
+  "toggleDisplay": false,
+  "autoToggleDisplay": false,
+  "minimized": false,
+}
+            );
+            map_cfcedf90bc57029549ae9ba7f8a620a7.addControl(mini_map_0826c7b5c5693beb8f9c88b546b48f59);
+        
+    
+            var marker_7ae0f5b7bec78ae15185aed3a0d81cdf = L.marker(
+                [37.55, 126.99],
+                {
+}
+            ).addTo(map_cfcedf90bc57029549ae9ba7f8a620a7);
+        
+    
+        var popup_c806a5ff97bb10db6e5d2d7f43586e8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ed57ab55d622029ceba26f96583ed54 = $(`<div id="html_6ed57ab55d622029ceba26f96583ed54" style="width: 100.0%; height: 100.0%;"><b>클릭하면 보이는 팝업창</b></div>`)[0];
+                popup_c806a5ff97bb10db6e5d2d7f43586e8f.setContent(html_6ed57ab55d622029ceba26f96583ed54);
+            
+        
+
+        marker_7ae0f5b7bec78ae15185aed3a0d81cdf.bindPopup(popup_c806a5ff97bb10db6e5d2d7f43586e8f)
+        ;
+
+        
+    
+    
+            marker_7ae0f5b7bec78ae15185aed3a0d81cdf.bindTooltip(
+                `<div>
+                     서울 남산(마커에 마우스를 올리면 보여짐)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_708fe4cea98304e9571c1620df29a231 = L.marker(
+                [37.54706945947954, 127.04740975332888],
+                {
+}
+            ).addTo(map_cfcedf90bc57029549ae9ba7f8a620a7);
+        
+    
+            var marker_29f1b26ec4891f54dbfea343562ecf8f = L.marker(
+                [37.54461957910074, 127.05590699103249],
+                {
+}
+            ).addTo(map_cfcedf90bc57029549ae9ba7f8a620a7);
+        
+    
+        var popup_57e4fc5c3a3f0396af03c1baa276ee43 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var i_frame_2b4f611f59ffa0ddbf9d4d056f9f1cf8 = $(`<iframe src="data:text/html;charset=utf-8;base64,CiAgICA8ZGl2PiDshLHsiJjsl60gLSDsl6zquLDsl5Ag6ri0IOuCtOyaqSDshJzrj4Qg7IS466Gc66GcIOuCmOyYpOyngCDslYrslYTsmpQhPC9kaXY+" width="250" style="border:none !important;" height="300"></iframe>`)[0];
+                popup_57e4fc5c3a3f0396af03c1baa276ee43.setContent(i_frame_2b4f611f59ffa0ddbf9d4d056f9f1cf8);
+            
+        
+
+        marker_29f1b26ec4891f54dbfea343562ecf8f.bindPopup(popup_57e4fc5c3a3f0396af03c1baa276ee43)
+        ;
+
+        
+    
+    
+            var marker_31b041f87b131da50c631ba092bb9292 = L.marker(
+                [37.54041716624373, 127.06914637466906],
+                {
+}
+            ).addTo(map_cfcedf90bc57029549ae9ba7f8a620a7);
+        
+    
+            var icon_0ee937f5911a4c7d840b20d22a145f71 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "heart",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f8d26ee2e5f1f491dfed75db1cde428 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6e836481d1a5eedb405a981fd40857c2 = $(`<div id="html_6e836481d1a5eedb405a981fd40857c2" style="width: 100.0%; height: 100.0%;"><b>지하철</b></div>`)[0];
+                popup_5f8d26ee2e5f1f491dfed75db1cde428.setContent(html_6e836481d1a5eedb405a981fd40857c2);
+            
+        
+
+        marker_31b041f87b131da50c631ba092bb9292.bindPopup(popup_5f8d26ee2e5f1f491dfed75db1cde428)
+        ;
+
+        
+    
+    
+            marker_31b041f87b131da50c631ba092bb9292.bindTooltip(
+                `<div>
+                     <i>건대입구역</i>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_31b041f87b131da50c631ba092bb9292.setIcon(icon_0ee937f5911a4c7d840b20d22a145f71);
+            
+    
+            tile_layer_938a40209d29abb47f674bb4b467500b.addTo(map_cfcedf90bc57029549ae9ba7f8a620a7);
+        
+    
+                marker_31b041f87b131da50c631ba092bb9292.setIcon(icon_0ee937f5911a4c7d840b20d22a145f71);
+            
+</script>
+</html>
